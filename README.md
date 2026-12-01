@@ -2,10 +2,6 @@
 
 A PySide6 desktop application that helps IT helpdesk staff inspect, monitor, diagnose, and maintain Windows 10/11 computers through a graphical interface, without requiring manual PowerShell terminal use.
 
-## Demo
-
-![Windows IT Support & Diagnostics user interface](ui_demo.png)
-
 ## Tech Stack
 
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
@@ -17,6 +13,11 @@ A PySide6 desktop application that helps IT helpdesk staff inspect, monitor, dia
 [![SQLite](https://img.shields.io/badge/SQLite-Database-003B57?logo=sqlite&logoColor=white)](https://www.sqlite.org/)
 [![pyqtgraph](https://img.shields.io/badge/pyqtgraph-Data%20Visualization-6A5ACD)](https://www.pyqtgraph.org/)
 [![PyInstaller](https://img.shields.io/badge/PyInstaller-Packaging-FFD43B?logo=python&logoColor=black)](https://pyinstaller.org/)
+
+
+## Demo
+
+![Windows IT Support & Diagnostics user interface](ui_demo.png)
 
 
 ## Project Structure

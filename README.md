@@ -18,11 +18,6 @@ A PySide6 desktop application that helps IT helpdesk staff inspect, monitor, dia
 [![pyqtgraph](https://img.shields.io/badge/pyqtgraph-Data%20Visualization-6A5ACD)](https://www.pyqtgraph.org/)
 [![PyInstaller](https://img.shields.io/badge/PyInstaller-Packaging-FFD43B?logo=python&logoColor=black)](https://pyinstaller.org/)
 
-## Resume Description
-
-**Windows IT Support & Diagnostics Desktop Application** — Developed a Windows desktop application for IT support and system diagnostics, featuring hardware/software inventory, real-time performance monitoring, network troubleshooting, Windows security inspection, event log analysis, guided maintenance tools, and automated diagnostic reporting.
-
-*Tech: Python, PySide6, PowerShell, WMI/CIM, psutil, pywin32, SQLite, pyqtgraph, PyInstaller.*
 
 ## Project Structure
 
